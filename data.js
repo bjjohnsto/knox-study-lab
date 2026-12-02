@@ -14,7 +14,7 @@
 
 /* Bump this whenever you change this file. It shows in the footer of the site,
    so you can tell at a glance whether your upload actually went live. */
-const BUILD = "Nov 17 \u2014 build 67";
+const BUILD = "Dec 1 \u2014 build 68";
 
 
 /* --- The seven class tabs. You probably never need to change these. ------ */
@@ -37,180 +37,221 @@ const SUBJECTS = [
    "optional" is the gray-italic only-if-not-finished-in-class kind, "test" is
    the red kind. ----------------------------------------------------------- */
 const HOMEWORK = {
-  "asOf": "2026-11-16",
-  "label": "Week of Nov 16 – Nov 20",
+  "asOf": "2026-12-01",
+  "label": "Week of Nov 30 – Dec 4",
   "tests": [
     {
-      "date": "2026-11-19",
-      "text": "Science Test: Chapter 7, Atoms and Molecules"
+      "date": "2026-12-02",
+      "text": "Math Test: Equations & Inequalities"
     },
     {
-      "date": "2026-11-20",
-      "text": "Bible Quiz: John 15:11, word for word"
+      "date": "2026-12-03",
+      "text": "Spelling Test: List 6"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Bible Quiz: John 15:1–3, word for word"
     }
   ],
   "soon": [
     {
-      "date": "2026-11-20",
-      "text": "Early release at 1:50 PM"
+      "date": "2026-12-04",
+      "text": "Chinese Proverbs due · Nativity book due"
     },
     {
-      "date": "2026-11-23",
-      "text": "Nov 23–24: e-learning days"
+      "date": "2026-12-07",
+      "text": "History Mini Book due · Lit Rations Project due · Bible passage presentations begin (Mon & Tue)"
     },
     {
-      "date": "2026-11-25",
-      "text": "Nov 25–27: Thanksgiving, no school"
+      "date": "2026-12-08",
+      "text": "Lit Venn diagram due"
     },
     {
-      "date": "2026-12-03",
-      "text": "Spelling List 6 Test"
+      "date": "2026-12-09",
+      "text": "Bible ornament project due · John 15:4–5 quiz"
     },
     {
-      "date": "2026-12-14",
-      "text": "World History Unit 6 Ancient China test (mid-December). Unit 6 Blooket is on Teams"
+      "date": "2026-12-11",
+      "text": "John 15:6–9 quiz"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "John 15:10–11 quiz · Ancient China test (mid-December)"
     }
   ],
   "days": [
     {
-      "date": "2026-11-16",
+      "date": "2026-11-30",
       "tasks": [
         {
           "cls": "Math",
           "teacher": "Mrs. George · C205",
           "subject": "math",
-          "text": "Finish pg. 25 (skip #9 & 10), due Tue"
+          "text": "Complete Equations & Inequalities study guide"
+        },
+        {
+          "cls": "History",
+          "teacher": "Mrs. Martinez",
+          "subject": "history",
+          "text": "Turn in e-learning"
         },
         {
           "cls": "Bible",
           "teacher": "Mrs. Vowels · C206",
           "subject": "bible",
-          "text": "Study John 15:11"
-        },
-        {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "Reading log (due Friday)"
+          "text": "Study John 15:1–3"
         },
         {
           "cls": "ELA",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "ela",
-          "text": "Nativity rough typing (due Friday)"
+          "text": "Nativity illustrations"
         },
         {
           "cls": "Science",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "science",
-          "text": "Pages 113–114"
+          "text": "Design cereal box outline (due Tue)"
         }
       ]
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-01",
       "tasks": [
-        {
-          "cls": "Math",
-          "teacher": "Mrs. George · C205",
-          "subject": "math",
-          "text": "Finish pg. 28, show all steps, due Wed"
-        },
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "Study John 15:11"
-        },
         {
           "cls": "Literature",
           "teacher": "Mrs. Vowels · C206",
           "subject": "literature",
-          "text": "Wickedness vs. Righteousness study"
-        },
-        {
-          "cls": "ELA",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "ela",
-          "text": "Nativity rough typing (due Friday)"
+          "text": "DUE: Rations project permission slip",
+          "test": true
         },
         {
           "cls": "Science",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "science",
-          "text": "Pages 119–120"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "tasks": [
-        {
-          "cls": "Science",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "science",
-          "text": "DUE: cereal box",
+          "text": "DUE: cereal box outline",
           "test": true
         },
         {
           "cls": "Math",
           "teacher": "Mrs. George · C205",
           "subject": "math",
-          "text": "Finish pg. 32, show all steps, due Thu"
+          "text": "Study guide checked in class; prepare for the test"
+        },
+        {
+          "cls": "History",
+          "teacher": "Mrs. Martinez",
+          "subject": "history",
+          "text": "Chinese Culture: Art"
         },
         {
           "cls": "Bible",
           "teacher": "Mrs. Vowels · C206",
           "subject": "bible",
-          "text": "Study John 15:11"
+          "text": "Study John 15:1–3"
+        },
+        {
+          "cls": "Bible",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "bible",
+          "text": "Isaiah 11 study (if not finished in class/study hall)",
+          "optional": true
         },
         {
           "cls": "ELA",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "ela",
-          "text": "Nativity rough typing (due Friday)"
-        },
-        {
-          "cls": "Science",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "science",
-          "text": "Blooket: study for Thursday test"
+          "text": "Nativity illustrations"
         }
       ]
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-02",
       "tasks": [
         {
-          "cls": "Science",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "science",
-          "text": "TEST: Chapter 7",
+          "cls": "Math",
+          "teacher": "Mrs. George · C205",
+          "subject": "math",
+          "text": "TEST: Equations & Inequalities",
           "test": true
         },
         {
           "cls": "History",
           "teacher": "Mrs. Martinez",
           "subject": "history",
-          "text": "Shang graphic organizer (due Friday)"
+          "text": "Qin Dynasty & vocab review (Lessons 1–3)"
         },
         {
           "cls": "Bible",
           "teacher": "Mrs. Vowels · C206",
           "subject": "bible",
-          "text": "Study John 15:11 for Friday quiz"
+          "text": "Study John 15:1–3"
         },
         {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "Finish reading log"
+          "cls": "Spelling",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Study List 6 for Thursday test"
         },
         {
           "cls": "ELA",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "ela",
-          "text": "Nativity rough typing (due Friday)"
+          "text": "Nativity illustrations"
+        },
+        {
+          "cls": "Science",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "science",
+          "text": "Cereal box"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "tasks": [
+        {
+          "cls": "Spelling",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "TEST: List 6",
+          "test": true
+        },
+        {
+          "cls": "History",
+          "teacher": "Mrs. Martinez",
+          "subject": "history",
+          "text": "Chinese Proverbs: start in class, likely finish at home (due Fri)"
+        },
+        {
+          "cls": "Bible",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "bible",
+          "text": "Study John 15:1–3 for Friday quiz"
+        },
+        {
+          "cls": "Bible",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "bible",
+          "text": "Passage to study & prepare to share (handout) · ornament project given (due 12/9)"
+        },
+        {
+          "cls": "Literature",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "literature",
+          "text": "Venn diagram given (due Tue 12/8)"
+        },
+        {
+          "cls": "ELA",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Nativity illustrations"
+        },
+        {
+          "cls": "Science",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "science",
+          "text": "Ch. 8 workbook pp. 121–122"
         },
         {
           "cls": "Math",
@@ -221,41 +262,41 @@ const HOMEWORK = {
       ]
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-04",
       "tasks": [
         {
           "cls": "Bible",
           "teacher": "Mrs. Vowels · C206",
           "subject": "bible",
-          "text": "QUIZ: John 15:11",
+          "text": "QUIZ: John 15:1–3",
           "test": true
         },
         {
           "cls": "History",
           "teacher": "Mrs. Martinez",
           "subject": "history",
-          "text": "DUE: Shang graphic organizer",
-          "test": true
-        },
-        {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "DUE: Reading log",
+          "text": "DUE: Chinese Proverbs",
           "test": true
         },
         {
           "cls": "ELA",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "ela",
-          "text": "DUE: Nativity rough typing",
+          "text": "DUE: finished Nativity book at end of class",
           "test": true
+        },
+        {
+          "cls": "History",
+          "teacher": "Mrs. Martinez",
+          "subject": "history",
+          "text": "Mini Book (due Mon 12/7)"
         },
         {
           "cls": "Science",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "science",
-          "text": "Begin cereal boxes"
+          "text": "Ch. 8 workbook pp. 125–126 (not homework)",
+          "optional": true
         },
         {
           "cls": "Math",
@@ -11371,5 +11412,23 @@ const STUDY_ITEMS = [
     "reference": "John 15:11",
     "version": "ESV",
     "text": "These things I have spoken to you, that my joy may be in you, and that your joy may be full."
+  },
+  {
+    "id": "bible-john-15-1-3",
+    "subject": "bible",
+    "title": "John 15:1–3",
+    "assess": "quiz",
+    "added": "2026-12-01",
+    "quiz": "2026-12-04",
+    "note": "Quiz Friday 12/4. Three verses, word for word, ESV. He has learned these before; work one verse at a time.",
+    "type": "verse",
+    "reference": "John 15:1–3",
+    "version": "ESV",
+    "text": "I am the true vine, and my Father is the vinedresser. Every branch in me that does not bear fruit he takes away, and every branch that does bear fruit he prunes, that it may bear more fruit. Already you are clean because of the word that I have spoken to you.",
+    "lines": [
+      "I am the true vine, and my Father is the vinedresser.",
+      "Every branch in me that does not bear fruit he takes away, and every branch that does bear fruit he prunes, that it may bear more fruit.",
+      "Already you are clean because of the word that I have spoken to you."
+    ]
   }
 ];

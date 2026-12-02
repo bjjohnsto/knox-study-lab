@@ -733,6 +733,18 @@
 
   var game = null;
 
+  /* "Back to question N": shown on every unanswered question after the first.
+     Going back un-scores the previous answer, so he answers it again fresh
+     and the score stays honest. */
+  function backRow(n) {
+    return '<div class="btn-row"><button class="btn btn--quiet" id="backq" type="button">\u2190 Back to question ' +
+      n + "</button></div>";
+  }
+  function wireBack(fn) {
+    var b = document.getElementById("backq");
+    if (b) b.addEventListener("click", fn);
+  }
+
   function startGame(itemId, drillId) {
     var item = itemById(itemId);
     if (!item) { location.hash = "#/"; return; }
@@ -764,7 +776,8 @@
       goals: 0,
       misses: 0,
       results: [],
-      missedRecall: []
+      missedRecall: [],
+      wrongAt: []
     };
     renderQuestion();
   }
@@ -805,11 +818,19 @@
           return '<button class="answer" data-i="' + i + '">' + esc(o) + "</button>";
         }).join("") +
       "</div>" +
-      '<div class="verdict" id="verdict" role="status" aria-live="polite"></div>';
+      '<div class="verdict" id="verdict" role="status" aria-live="polite"></div>' +
+      (game.idx > 0 && game.questions[game.idx - 1].kind !== "order" ? backRow(game.idx) : "");
 
     document.getElementById("answers").addEventListener("click", function (e) {
       var btn = e.target.closest(".answer");
       if (btn) answer(btn, q);
+    });
+    wireBack(function () {
+      game.idx--;
+      var was = game.results.pop();
+      if (was) game.goals--;
+      else { game.misses--; if (game.wrongAt.pop()) game.missedRecall.pop(); }
+      renderQuestion();
     });
   }
 
@@ -817,6 +838,8 @@
     var buttons = Array.prototype.slice.call(document.querySelectorAll(".answer"));
     buttons.forEach(function (b) { b.disabled = true; });
 
+    var b0 = document.getElementById("backq");
+    if (b0) b0.parentNode.remove();
     var picked = btn.textContent;
     var right = picked === q.answer;
     game.results.push(right);
@@ -825,6 +848,7 @@
       game.misses++;
       btn.classList.add("answer--wrong");
       game.missedRecall.push(q.recall);
+      game.wrongAt.push(true);
       buttons.forEach(function (b) {
         if (b.textContent === q.answer) b.classList.add("answer--right");
         else if (b !== btn) b.classList.add("answer--dim");
@@ -2102,7 +2126,7 @@
   function renderExact(item, subset) {
     var all = item.exact || [];
     var deck = subset && subset.length ? subset : all;
-    var at = 0, hint = 0, misses = [], tries = 0;
+    var at = 0, hint = 0, misses = [], tries = 0, added = [];
 
     function paint(result, typedText) {
       var e = deck[at];
@@ -2135,12 +2159,15 @@
             '<div class="btn-row"><button class="btn" id="check">Check it</button>' +
               (tries > 0 && hint === 0 ? '<button class="btn btn--quiet" id="hint">First letters</button>' : "") +
             "</div>" +
-            (tries === 0 ? '<p class="chant-hint">From memory first. A hint opens up after one try.</p>' : "")) +
+            (tries === 0 ? '<p class="chant-hint">From memory first. A hint opens up after one try.</p>' : "") +
+            (at > 0 && tries === 0 ? backRow(at) : "")) +
         '<p class="card-counter">' + (at + 1) + " of " + deck.length + "</p>";
 
       if (result) {
         document.getElementById("next").addEventListener("click", function () {
-          if (!result.ok || tries > 1 || hint > 0) { if (misses.indexOf(e) < 0) misses.push(e); }
+          var add = (!result.ok || tries > 1 || hint > 0) && misses.indexOf(e) < 0;
+          if (add) misses.push(e);
+          added.push(add);
           at++; hint = 0; tries = 0;
           if (at >= deck.length) done(); else paint();
         });
@@ -2149,6 +2176,11 @@
         document.getElementById("next").focus();
         return;
       }
+      wireBack(function () {
+        at--; hint = 0; tries = 0;
+        if (added.pop()) misses.pop();
+        paint();
+      });
       var box = document.getElementById("box");
       box.focus();
       box.addEventListener("keydown", function (ev) {
@@ -3581,7 +3613,21 @@
             (q.kind === "correct" ? underlineWord(q.prompt, q.underlined) : esc(q.prompt)) +
           "</p></div>" +
         body +
-        '<div class="verdict" id="verdict" role="status" aria-live="polite"></div>';
+        '<div class="verdict" id="verdict" role="status" aria-live="polite"></div>' +
+        (g.idx > 0 ? backRow(g.idx) : "");
+
+      wireBack(function () {
+        g.idx--;
+        var was = g.results.pop();
+        if (was) g.goals--;
+        else { g.misses--; g.missed.pop(); }
+        paint();
+      });
+      /* once he starts answering, the back button goes away */
+      document.getElementById("answers").addEventListener("click", function () {
+        var b0 = document.getElementById("backq");
+        if (b0) b0.parentNode.remove();
+      }, true);
 
       if (q.kind === "multi") wireMulti(q);
       else if (q.kind === "correct") wireCorrect(q);
@@ -3908,7 +3954,8 @@
         '<div class="btn-row">' +
           (placed.length ? '<button class="btn btn--quiet" id="undo">Undo last word</button>' : "") +
           '<button class="btn btn--quiet" id="restart">Start over</button>' +
-        "</div>";
+        "</div>" +
+        (at > 0 && !placed.length ? '<div class="btn-row"><button class="btn btn--quiet" id="backq" type="button">\u2190 Back to part ' + at + "</button></div>" : "");
 
       document.getElementById("bank").addEventListener("click", function (e) {
         var chip = e.target.closest(".chip");
@@ -3921,6 +3968,7 @@
       document.getElementById("restart").addEventListener("click", function () {
         renderVerseOrder(item, at);
       });
+      wireBack(function () { renderVerseOrder(item, at - 1); });
     }
 
     function tap(n) {
@@ -3976,6 +4024,7 @@
        the comparison is honest. Verse fades still work out loud. */
     var typedMode = drillId === "extras";
     var mine = "";
+    var marks = [];
 
     function paint() {
       var c = deck[i];
@@ -4008,7 +4057,13 @@
               '<button class="btn btn--quiet" id="miss">I missed it</button>'
             : '<button class="btn" id="show">Show me</button>') +
         "</div>" +
+        (!shown && i > 0 ? backRow(i) : "") +
         '<p class="card-counter">' + (i + 1) + " of " + deck.length + "</p>";
+      wireBack(function () {
+        i--; shown = false; mine = "";
+        if (marks.pop() === false) missed.pop();
+        paint();
+      });
 
       if (typedMode && !shown) {
         var mb = document.getElementById("mine");
@@ -4030,6 +4085,7 @@
     }
 
     function mark(ok) {
+      marks.push(ok);
       if (!ok) missed.push(deck[i]);
       i++; shown = false; mine = "";
       if (i >= deck.length) done(); else paint();
