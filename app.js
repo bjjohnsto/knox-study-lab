@@ -1288,7 +1288,10 @@
     var maps = (item.maps || []).filter(function (m) { return (m.blanks || []).length; });
     if (!maps.length) { app.innerHTML = '<p class="lede">No maps on this item.</p>'; return; }
 
-    var g = { map: 0, pos: 0, clean: 0, total: 0, order: [], solved: {}, missed: false, tries: 0, shown: false };
+    var g = { map: 0, pos: 0, clean: 0, total: 0, order: [], solved: {}, missed: false, tries: 0, shown: false, showBank: false };
+    /* The word bank in the typing version is for looking at, not tapping:
+       sorted A to Z so he can scan it, and names he has done are crossed off. */
+    function shuffleOnce(m) { return m.bank.slice().sort(); }
     maps.forEach(function (m) { g.total += m.blanks.length; });
 
     function startMap() {
@@ -1297,9 +1300,23 @@
       paint();
     }
 
-    function overlay(m, bi, b) {
+    function overlay(m, bi, b, layer) {
       var done = g.solved[bi];
       var now  = !done && g.order[g.pos] === bi;
+      /* If the map carries the country's own shape, the whole country glows
+         orange while he is being asked about it and takes its colour once he
+         gets it, so there is never any doubt which one the question means. */
+      var shade = "";
+      if (b.region && (now || done)) {
+        var R = b.region, mid = "rm" + g.map + "_" + bi;
+        shade = '<mask id="' + mid + '" maskUnits="userSpaceOnUse" x="' + R.x + '" y="' + R.y +
+            '" width="' + R.w + '" height="' + R.h + '">' +
+            '<image href="' + R.src + '" x="' + R.x + '" y="' + R.y + '" width="' + R.w + '" height="' + R.h + '"/></mask>' +
+          '<rect x="' + R.x + '" y="' + R.y + '" width="' + R.w + '" height="' + R.h + '" fill="' +
+            (now ? "#E8641A" : (b.fill || "#CBEBD0")) + '" fill-opacity="' + (now ? 0.55 : 0.6) +
+            '" mask="url(#' + mid + ')"' + (now ? ' class="mappulse"' : "") + "/>";
+      }
+      if (layer === "shade") return shade;
       if (b.pin) {
         /* Countries in the Levant sit very close together, so pins stay small
            and each one carries its own label offset to stop them colliding. */
@@ -1308,23 +1325,31 @@
         var lx = b.x + (typeof b.labelDx === "number" ? b.labelDx : r + 3);
         var ly = b.y + (typeof b.labelDy === "number" ? b.labelDy : 0);
         var fs = Math.round(r * 1.25);
+        /* One dot at a time. Countries he hasn't reached yet show nothing, so
+           the only dot on the map is the big orange one he has to name.
+           Countries he has named show just their label, joined to the spot
+           by a thin line instead of a dot. */
+        if (!now && !done) return "";
+        if (now) {
+          var R = Math.max(Math.round(r * 1.9), 18);
+          return '<g>' +
+            '<circle cx="' + b.x + '" cy="' + b.y + '" r="' + (R + 9) +
+              '" fill="none" stroke="#E8641A" stroke-width="6" class="mappulse"/>' +
+            '<circle cx="' + b.x + '" cy="' + b.y + '" r="' + R + '" fill="#E8641A" stroke="#FFFFFF" stroke-width="4"/>' +
+            '<text x="' + b.x + '" y="' + (b.y + R * 0.5) + '" text-anchor="middle" font-size="' + Math.round(R * 1.45) +
+              '" font-family="Arial, sans-serif" font-weight="700" fill="#FFFFFF">?</text>' +
+            "</g>";
+        }
+        var nx = Math.min(Math.max(b.x, lx), lx + lw), ny = Math.min(Math.max(b.y, ly - r), ly + r);
+        var far = Math.abs(nx - b.x) + Math.abs(ny - b.y) > 4;
         return '<g>' +
-          (now ? '<circle cx="' + b.x + '" cy="' + b.y + '" r="' + (r + 7) +
-                 '" fill="none" stroke="#E8641A" stroke-width="3.5" class="mappulse"/>' : "") +
-          '<circle cx="' + b.x + '" cy="' + b.y + '" r="' + r + '" ' +
-            'fill="' + (done ? (b.fill || "#CBEBD0") : now ? "#FFF1E4" : "#FFFFFF") + '" ' +
-            'stroke="' + (now ? "#E8641A" : "#12241A") + '" stroke-width="' + (now ? 3 : 2) + '"/>' +
-          (done
-            ? '<rect x="' + lx + '" y="' + (ly - r) + '" width="' + lw +
-              '" height="' + (2 * r) + '" rx="4" fill="#FFFFFF" stroke="#12241A" stroke-width="1.5"/>' +
-              '<text x="' + (lx + lw / 2) + '" y="' + (ly + fs * 0.36) + '" text-anchor="middle" ' +
-              'font-size="' + fs + '" font-family="Atkinson Hyperlegible, Arial, sans-serif" ' +
-              'font-weight="700" fill="#12241A">' + esc(b.answer) + "</text>"
-            : '<text x="' + b.x + '" y="' + (b.y + (now ? r * 0.75 : r * 0.42)) +
-              '" text-anchor="middle" font-size="' + Math.round(r * (now ? 2.1 : 1.2)) +
-              '" font-family="Arial, sans-serif" font-weight="700" fill="' +
-              (now ? "#E8641A" : "#12241A") + '"' +
-              (now ? ' stroke="#FFFFFF" stroke-width="4" paint-order="stroke"' : "") + ">?</text>") +
+          (far ? '<line x1="' + b.x + '" y1="' + b.y + '" x2="' + nx + '" y2="' + ny +
+                 '" stroke="#12241A" stroke-width="1.5"/>' : "") +
+          '<rect x="' + lx + '" y="' + (ly - r) + '" width="' + lw +
+            '" height="' + (2 * r) + '" rx="4" fill="#FFFFFF" stroke="#12241A" stroke-width="1.5"/>' +
+          '<text x="' + (lx + lw / 2) + '" y="' + (ly + fs * 0.36) + '" text-anchor="middle" ' +
+            'font-size="' + fs + '" font-family="Atkinson Hyperlegible, Arial, sans-serif" ' +
+            'font-weight="700" fill="#12241A">' + esc(b.answer) + "</text>" +
           "</g>";
       }
       var pad = 3;
@@ -1385,15 +1410,28 @@
         '<div class="mapwrap"><svg class="mapsvg" viewBox="0 0 ' + m.w + " " + m.h + '" ' +
           'xmlns="http://www.w3.org/2000/svg" role="img" aria-label="' + esc(m.title) + '">' +
           '<image href="' + m.src + '" x="0" y="0" width="' + m.w + '" height="' + m.h + '"/>' +
+          m.blanks.map(function (bb, i) { return overlay(m, i, bb, "shade"); }).join("") +
           m.blanks.map(function (bb, i) { return overlay(m, i, bb); }).join("") +
           "</svg></div>" +
-        '<p class="chant-hint">' + esc(typed ? (b.pin ? "Type the name of the country with the glowing pin."
+        '<p class="chant-hint">' + esc(typed ? (b.region ? "What country is glowing orange? Type its name in the box."
+                                                       : b.pin ? "Type the name of the country with the glowing pin."
                                                        : "Type the name that goes in the highlighted blank.")
                                              : (b.prompt || "Which name goes in the highlighted blank?")) + "</p>" +
         (typed
-          ? finished ? "" : '<div class="btn-row"><input class="wordbox" id="box" type="text" autocomplete="off" ' +
-              'autocapitalize="words" autocorrect="off" spellcheck="false" placeholder="type the name"></div>' +
-            '<div class="btn-row"><button class="btn" id="check">Check it</button></div>'
+          ? finished ? "" :
+            /* The box sits right under the map, big and outlined in the same
+               orange as the country, so it is obvious where the answer goes. */
+            '<div class="btn-row"><label for="box" style="position:absolute;left:-9999px">Country name</label>' +
+              '<input class="wordbox" id="box" type="text" autocomplete="off" ' +
+              'autocapitalize="words" autocorrect="off" spellcheck="false" placeholder="Type the country here" ' +
+              'style="font-size:1.35rem;min-height:56px;width:min(100%,420px);border:3px solid #E8641A;border-radius:12px;text-align:center"></div>' +
+            '<div class="btn-row"><button class="btn" id="check">Check it</button>' +
+              '<button class="btn btn--quiet" id="bankbtn" type="button">' + (g.showBank ? "Hide word bank" : "Show word bank") + "</button></div>" +
+            (g.showBank
+              ? '<div class="mapbank" aria-label="Word bank">' + shuffleOnce(m).map(function (name) {
+                  return '<span class="chip' + (used[name] ? " chip--placed" : "") + '" style="cursor:default">' + esc(name) + "</span>";
+                }).join("") + "</div>"
+              : "")
           : '<div class="mapbank" id="bank">' +
           m.bank.map(function (name) {
             return '<button class="chip' + (used[name] ? " chip--placed" : "") + '"' +
@@ -1405,6 +1443,12 @@
 
       if (typed) {
         if (finished) return;
+        document.getElementById("bankbtn").addEventListener("click", function () {
+          g.showBank = !g.showBank;
+          var keep = document.getElementById("box").value;
+          paint(msg, tone);
+          document.getElementById("box").value = keep;
+        });
         var box = document.getElementById("box");
         var go = function () { typedAnswer(box.value); };
         box.addEventListener("keydown", function (e) { if (e.key === "Enter") go(); });

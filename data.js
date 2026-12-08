@@ -14,7 +14,7 @@
 
 /* Bump this whenever you change this file. It shows in the footer of the site,
    so you can tell at a glance whether your upload actually went live. */
-const BUILD = "Dec 7 \u2014 build 71";
+const BUILD = "Dec 7 \u2014 build 72";
 
 
 /* --- The seven class tabs. You probably never need to change these. ------ */
