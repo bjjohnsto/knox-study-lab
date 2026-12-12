@@ -14,7 +14,7 @@
 
 /* Bump this whenever you change this file. It shows in the footer of the site,
    so you can tell at a glance whether your upload actually went live. */
-const BUILD = "Dec 7 \u2014 build 72";
+const BUILD = "Dec 12 \u2014 build 74";
 
 
 /* --- The seven class tabs. You probably never need to change these. ------ */
@@ -37,54 +37,38 @@ const SUBJECTS = [
    "optional" is the gray-italic only-if-not-finished-in-class kind, "test" is
    the red kind. ----------------------------------------------------------- */
 const HOMEWORK = {
-  "asOf": "2026-12-07",
-  "label": "Week of Dec 7 – Dec 11",
+  "asOf": "2026-12-12",
+  "label": "Week of Dec 14 – Dec 18",
   "tests": [
     {
-      "date": "2026-12-09",
-      "text": "History: Asia Map Quiz (8 countries)"
+      "date": "2026-12-15",
+      "text": "Science Test: Chapter 8"
     },
     {
-      "date": "2026-12-09",
-      "text": "Bible Quiz: John 15:4–5, word for word"
+      "date": "2026-12-16",
+      "text": "Bible Quiz: John 15:10–11, word for word"
     },
     {
-      "date": "2026-12-10",
-      "text": "History Test: Ancient China"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "Bible Quiz: John 15:6–9, word for word"
-    },
-    {
-      "date": "2026-12-11",
-      "text": "ELA: Analytical Grammar Ch. 4 open-book test"
+      "date": "2026-12-17",
+      "text": "Spelling Test: List 7"
     }
   ],
   "soon": [
-    {
-      "date": "2026-12-07",
-      "text": "Bible Jesse Tree presentations Mon or Tue (check Knox's day)"
-    },
     {
       "date": "2026-12-14",
       "text": "Literature reading log due"
     },
     {
       "date": "2026-12-15",
-      "text": "Science Test · A Father's Promise project due"
-    },
-    {
-      "date": "2026-12-16",
-      "text": "Bible Quiz: John 15:10–11"
-    },
-    {
-      "date": "2026-12-17",
-      "text": "Spelling Test: List 7"
+      "text": "A Father's Promise project due"
     },
     {
       "date": "2026-12-18",
       "text": "6th grade Christmas party · early release 1:50, no aftercare"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Bible, Literature, History, Math: not posted yet"
     },
     {
       "date": "2026-12-21",
@@ -93,236 +77,140 @@ const HOMEWORK = {
   ],
   "days": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "tasks": [
         {
-          "cls": "History",
-          "teacher": "Mrs. Martinez",
-          "subject": "history",
-          "text": "DUE: Mini Book",
-          "test": true
-        },
-        {
           "cls": "Literature",
           "teacher": "Mrs. Vowels · C206",
           "subject": "literature",
-          "text": "DUE: Rations Project",
+          "text": "DUE: Reading log",
           "test": true
-        },
-        {
-          "cls": "Math",
-          "teacher": "Mrs. George · C205",
-          "subject": "math",
-          "text": "Pgs. 326–327, #1–21 odd only (due Tue)"
-        },
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "Complete Jesse Tree ornament · study John 15:4–5 (quiz Wed)"
-        },
-        {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "Complete Venn diagram if not finished in class",
-          "optional": true
         },
         {
           "cls": "Science",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "science",
-          "text": "Pgs. 127–128"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "tasks": [
-        {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "DUE: Venn diagram",
-          "test": true
-        },
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "Jesse Tree ornament due? (homework post says Tue, newsletter says Wed: confirm)",
-          "test": true
-        },
-        {
-          "cls": "Math",
-          "teacher": "Mrs. George · C205",
-          "subject": "math",
-          "text": "Pgs. 328–329, #1–17 odd only (due Wed)"
-        },
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "Study John 15:4–5"
-        },
-        {
-          "cls": "History",
-          "teacher": "Mrs. Martinez",
-          "subject": "history",
-          "text": "Study for Wednesday Asia map quiz"
-        },
-        {
-          "cls": "ELA",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "ela",
-          "text": "Analytical Grammar Ch. 4: finish the evens not finished in class"
-        },
-        {
-          "cls": "Science",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "science",
-          "text": "Famous Inventors"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "tasks": [
-        {
-          "cls": "History",
-          "teacher": "Mrs. Martinez",
-          "subject": "history",
-          "text": "QUIZ: Asia map (8 countries)",
-          "test": true
-        },
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "QUIZ: John 15:4–5",
-          "test": true
-        },
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "Study John 15:6–9 (quiz Fri)"
-        },
-        {
-          "cls": "History",
-          "teacher": "Mrs. Martinez",
-          "subject": "history",
-          "text": "Study for Thursday Ancient China test (Blooket)"
-        },
-        {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "Anger & pride study (due Thu)"
-        },
-        {
-          "cls": "ELA",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "ela",
-          "text": "Analytical Grammar Ch. 4: finish the evens"
-        },
-        {
-          "cls": "Science",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "science",
-          "text": "Pg. 133"
-        },
-        {
-          "cls": "Math",
-          "teacher": "Mrs. George · C205",
-          "subject": "math",
-          "text": "No homework"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "tasks": [
-        {
-          "cls": "History",
-          "teacher": "Mrs. Martinez",
-          "subject": "history",
-          "text": "TEST: Ancient China",
-          "test": true
-        },
-        {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "DUE: Anger & pride study",
-          "test": true
-        },
-        {
-          "cls": "Math",
-          "teacher": "Mrs. George · C205",
-          "subject": "math",
-          "text": "Pg. 333, #14–22 (due Fri)"
-        },
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "Study John 15:6–9 for Friday quiz"
-        },
-        {
-          "cls": "ELA",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "ela",
-          "text": "Analytical Grammar Ch. 4: finish the evens (test Fri)"
-        },
-        {
-          "cls": "Science",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "science",
-          "text": "Pg. 134"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "tasks": [
-        {
-          "cls": "Bible",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "bible",
-          "text": "QUIZ: John 15:6–9",
-          "test": true
-        },
-        {
-          "cls": "ELA",
-          "teacher": "Mrs. Servizzi · C208",
-          "subject": "ela",
-          "text": "TEST: Analytical Grammar Ch. 4 (open book)",
-          "test": true
-        },
-        {
-          "cls": "Literature",
-          "teacher": "Mrs. Vowels · C206",
-          "subject": "literature",
-          "text": "Reading log due Mon (up to 30 min can be children's Christmas books) · A Father's Promise project due Tue"
+          "text": "Blooket review for Tuesday's Ch. 8 test"
         },
         {
           "cls": "Spelling",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "ela",
-          "text": "Weekend: study List 7 (test Thu 12/17)"
+          "text": "Study List 7 (test Thu)"
+        },
+        {
+          "cls": "Bible",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "bible",
+          "text": "Study John 15:10–11 (quiz Wed)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "tasks": [
+        {
+          "cls": "Science",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "science",
+          "text": "TEST: Chapter 8",
+          "test": true
+        },
+        {
+          "cls": "Literature",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "literature",
+          "text": "DUE: A Father's Promise project",
+          "test": true
+        },
+        {
+          "cls": "ELA",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Analytical Grammar Ch. 5: finish the evens not finished in class (no test this chapter)"
+        },
+        {
+          "cls": "Spelling",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Study List 7 (test Thu)"
+        },
+        {
+          "cls": "Bible",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "bible",
+          "text": "Study John 15:10–11 for Wednesday quiz"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "tasks": [
+        {
+          "cls": "Bible",
+          "teacher": "Mrs. Vowels · C206",
+          "subject": "bible",
+          "text": "QUIZ: John 15:10–11",
+          "test": true
         },
         {
           "cls": "Science",
           "teacher": "Mrs. Servizzi · C208",
           "subject": "science",
-          "text": "In-class project"
+          "text": "Famous Inventors Project"
         },
         {
-          "cls": "Math",
-          "teacher": "Mrs. George · C205",
-          "subject": "math",
+          "cls": "ELA",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Analytical Grammar Ch. 5: finish the evens"
+        },
+        {
+          "cls": "Spelling",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Study List 7 for Thursday test"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "tasks": [
+        {
+          "cls": "Spelling",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "TEST: List 7",
+          "test": true
+        },
+        {
+          "cls": "Science",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "science",
+          "text": "Famous Inventors Project"
+        },
+        {
+          "cls": "ELA",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Analytical Grammar Ch. 5: finish the evens"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "tasks": [
+        {
+          "cls": "Science",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "science",
           "text": "No homework"
+        },
+        {
+          "cls": "ELA",
+          "teacher": "Mrs. Servizzi · C208",
+          "subject": "ela",
+          "text": "Christmas party · early release 1:50, no aftercare"
         }
       ]
     }
@@ -11788,8 +11676,8 @@ const STUDY_ITEMS = [
     "assess": "quiz",
     "added": "2026-12-07",
     "quiz": "2026-12-09",
-    "pin": true,
-    "note": "Map quiz Wednesday 12/9. The 8 FIND countries from Mrs. Martinez's map sheet. The review countries (India and its neighbors) are not graded, so they're left off.",
+    "pin": false,
+    "note": "Map quiz was Wednesday 12/9. Kept up through Monday 12/14 as an example; it disappears Tuesday. The 8 FIND countries from Mrs. Martinez's map sheet.",
     "type": "bundle",
     "maps": [
       {
@@ -11983,7 +11871,8 @@ const STUDY_ITEMS = [
       "maptype",
       "maplabel",
       "extras"
-    ]
+    ],
+    "showUntil": "2026-12-14"
   },
   {
     "id": "hist-china-test",

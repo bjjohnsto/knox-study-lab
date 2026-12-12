@@ -83,8 +83,11 @@
 
   /* Once a quiz date has gone by, that item disappears from the site on its
      own. Delete its block from data.js when you want it gone for good. */
+  /* An item can carry "showUntil" to stay up past its quiz date (to use as an
+     example, say). It still shows its real quiz date, marked as passed, and
+     disappears the day after showUntil. */
   function isPast(item) {
-    var d = daysUntil(item.quiz);
+    var d = daysUntil(item.showUntil || item.quiz);
     return d !== null && d < 0;
   }
   function activeFor(subjectId) {
