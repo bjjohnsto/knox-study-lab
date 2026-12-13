@@ -14,7 +14,7 @@
 
 /* Bump this whenever you change this file. It shows in the footer of the site,
    so you can tell at a glance whether your upload actually went live. */
-const BUILD = "Dec 12 \u2014 build 74";
+const BUILD = "Dec 13 \u2014 build 75";
 
 
 /* --- The seven class tabs. You probably never need to change these. ------ */
@@ -12456,6 +12456,710 @@ const STUDY_ITEMS = [
       "flash"
     ],
     "rival": "Verb Vipers",
+    "matchLength": 10
+  },
+  {
+    "id": "sci-ch8-test",
+    "subject": "science",
+    "title": "Science Test: Chapter 8, Electricity and Magnetism",
+    "added": "2026-12-13",
+    "quiz": "2026-12-15",
+    "pin": true,
+    "note": "Test Tuesday 12/15. All 24 terms on Mrs. Servizzi’s study guide in the book’s wording, her True/False sheet with the right answers, and the Key Ideas from p. 210.",
+    "type": "bundle",
+    "words": [
+      {
+        "word": "ampere",
+        "meaning": "The unit used to measure how much current flows through a given part of a circuit in one second."
+      },
+      {
+        "word": "circuit",
+        "meaning": "A continuous, unbroken path through which electricity can flow."
+      },
+      {
+        "word": "coils and core",
+        "meaning": "Coiling a current-carrying wire makes its magnetic field stronger, and adding a metal core to the coil makes the magnetism even stronger. More coils = stronger electromagnet; a larger core does even more work."
+      },
+      {
+        "word": "conductor",
+        "meaning": "A material that allows electricity to flow through it easily. Most metals are good conductors."
+      },
+      {
+        "word": "electrical devices",
+        "meaning": "Devices that handle the transfer of electricity for POWER, like a toaster using electricity to make heat. They cannot transfer information."
+      },
+      {
+        "word": "electromagnet",
+        "meaning": "A coil of wire with a core attached to an electrical source. When electricity travels through the coil, the core acts like a magnet."
+      },
+      {
+        "word": "electrolyte",
+        "meaning": "A liquid or paste substance that conducts electricity."
+      },
+      {
+        "word": "electronic devices",
+        "meaning": "Devices that use electricity to communicate INFORMATION, like a TV, computer, or cell phone."
+      },
+      {
+        "word": "generator",
+        "meaning": "A machine that converts motion into electrical energy."
+      },
+      {
+        "word": "Hans Christian Oersted",
+        "meaning": "Danish scientist who in 1820 discovered that current traveling through a wire produces a weak magnetic field in the wire."
+      },
+      {
+        "word": "how a battery works",
+        "meaning": "An electric cell uses chemical energy to produce an electrical current. Freed electrons leave the negative terminal, travel along the wire path of the circuit, and enter the cell again through the positive terminal."
+      },
+      {
+        "word": "how magnetism produces electricity",
+        "meaning": "Moving a magnet around or through a loop of wire produces electricity in the wire. Either the wire or the magnet must be moving."
+      },
+      {
+        "word": "integrated circuit",
+        "meaning": "A very small circuit with all of its components in a single unit. Also called a microchip."
+      },
+      {
+        "word": "Joseph Henry",
+        "meaning": "American scientist who in 1831 discovered that moving a magnet around or through a loop of wire produces electricity in the wire."
+      },
+      {
+        "word": "Michael Faraday",
+        "meaning": "British scientist who, like Joseph Henry, discovered that moving a magnet around or through a loop of wire produces electricity."
+      },
+      {
+        "word": "magnet",
+        "meaning": "Any material that has the ability to attract iron. Magnets also attract nickel and cobalt."
+      },
+      {
+        "word": "parallel circuit",
+        "meaning": "A circuit that has multiple paths for the electricity to flow. If one bulb burns out, the others stay lit."
+      },
+      {
+        "word": "series circuit",
+        "meaning": "A circuit that has only one path, or one circuit, for the electricity to travel. If one bulb burns out, they all go out."
+      },
+      {
+        "word": "parallel and series circuits in buildings",
+        "meaning": "Buildings are wired with parallel circuits, so each light and outlet has its own path and one burned-out bulb doesn’t shut off the rest. A series circuit (like old Christmas lights) goes all dark when one bulb breaks."
+      },
+      {
+        "word": "resistor",
+        "meaning": "Something that reduces the flow of electrons, like the filament in a light bulb or the heating element in a toaster."
+      },
+      {
+        "word": "semiconductor",
+        "meaning": "A material that can work as a conductor or as an insulator. Silicon is an excellent one."
+      },
+      {
+        "word": "static electricity",
+        "meaning": "Occurs when electrical charges build up on the surface of an object."
+      },
+      {
+        "word": "current electricity",
+        "meaning": "The flow of electrons around a circuit."
+      },
+      {
+        "word": "volt",
+        "meaning": "The measurement of the amount of electrical push or force in a circuit."
+      },
+      {
+        "word": "watt",
+        "meaning": "The measurement of power, or how fast work is done."
+      },
+      {
+        "word": "William Sturgeon",
+        "meaning": "In 1825 he discovered that adding a metal core to a coil of wire increases the magnetism even more."
+      },
+      {
+        "word": "insulator",
+        "meaning": "A material that does not allow electricity to flow through it. Plastic, wood, and glass are good insulators."
+      },
+      {
+        "word": "switch",
+        "meaning": "A conductor that can be moved to either bridge or not bridge the gap in a circuit."
+      },
+      {
+        "word": "short circuit",
+        "meaning": "When electricity takes an unexpected path because electricity always flows through the easiest path. It can cause sparks and fires."
+      },
+      {
+        "word": "electric cell",
+        "meaning": "A device that uses two different metals and an electrolyte to produce an electric current. A battery contains one or more of them."
+      },
+      {
+        "word": "magnetic field",
+        "meaning": "The area of magnetic force around a magnet."
+      },
+      {
+        "word": "maglev",
+        "meaning": "A magnetic levitation train, moved along a guideway by electromagnets so it floats above the track."
+      },
+      {
+        "word": "electrical signal",
+        "meaning": "An electric current that carries information."
+      },
+      {
+        "word": "binary number system",
+        "meaning": "Uses open and closed circuits to communicate the numbers 0 and 1. Open circuit = 0, closed circuit = 1."
+      }
+    ],
+    "questions": [
+      {
+        "kind": "tf",
+        "prompt": "The brain of the computer that tells the other parts of the computer what to do is called the central processing unit (CPU).",
+        "answer": true,
+        "why": "TRUE. The CPU acts like the brain of the computer and processes the information."
+      },
+      {
+        "kind": "tf",
+        "prompt": "Static electricity occurs when a circuit and a power source allow electrons to move.",
+        "answer": false,
+        "why": "FALSE. That’s CURRENT electricity. Static electricity is charges building up on the SURFACE of an object."
+      },
+      {
+        "kind": "tf",
+        "prompt": "Integrated circuits signal information by opening and closing electrical circuits in sequence.",
+        "answer": true,
+        "why": "TRUE. The book says integrated circuits signal information by opening and closing circuits in sequence (p. 207)."
+      },
+      {
+        "kind": "tf",
+        "prompt": "Current electricity is produced when charges build up on the surface of an object.",
+        "answer": false,
+        "why": "FALSE. That’s STATIC electricity. Current electricity is the flow of electrons around a circuit."
+      },
+      {
+        "kind": "tf",
+        "prompt": "The area of magnetic force around a magnet is called the magnetic field.",
+        "answer": true,
+        "why": "TRUE."
+      },
+      {
+        "kind": "tf",
+        "prompt": "Plastic, wood, and glass are good insulators.",
+        "answer": true,
+        "why": "TRUE. Insulators do not let electricity flow through them."
+      },
+      {
+        "kind": "tf",
+        "prompt": "A switch is a conductor that can be moved to bridge or not bridge the gap in a circuit.",
+        "answer": true,
+        "why": "TRUE."
+      },
+      {
+        "kind": "tf",
+        "prompt": "Magnetic force is strongest at the middle of the magnet.",
+        "answer": false,
+        "why": "FALSE. It’s strongest at the POLES. The middle is the weakest."
+      },
+      {
+        "kind": "tf",
+        "prompt": "Objects with like charges attract each other.",
+        "answer": false,
+        "why": "FALSE. Like charges REPEL. Unlike charges attract."
+      },
+      {
+        "kind": "tf",
+        "prompt": "Two south poles of magnets will repel each other.",
+        "answer": true,
+        "why": "TRUE. Opposite poles attract; same poles repel."
+      },
+      {
+        "kind": "tf",
+        "prompt": "RAM keeps information even after the computer is turned off.",
+        "answer": false,
+        "why": "FALSE. RAM stores information temporarily. It is lost when you turn the computer off. ROM is the built-in memory that can’t be changed."
+      },
+      {
+        "kind": "tf",
+        "prompt": "A computer understands why 2 × 2 = 4.",
+        "answer": false,
+        "why": "FALSE. It can process the fact, but it would not know WHY two times two equals four. It only does what it was programmed to do."
+      },
+      {
+        "kind": "tf",
+        "prompt": "An electromagnet is much stronger than a natural magnet.",
+        "answer": true,
+        "why": "TRUE (p. 199)."
+      },
+      {
+        "kind": "tf",
+        "prompt": "A wire resting between two magnets produces electricity.",
+        "answer": false,
+        "why": "FALSE. Either the wire or the magnet must be MOVING."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Who discovered that current traveling through a wire produces a weak magnetic field?",
+        "options": [
+          "Hans Christian Oersted",
+          "Joseph Henry",
+          "William Sturgeon",
+          "Thomas Edison"
+        ],
+        "answer": "Hans Christian Oersted",
+        "why": "Oersted, 1820: electricity → magnetism."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Who discovered that adding a metal core to a coil of wire increases the magnetism even more?",
+        "options": [
+          "William Sturgeon",
+          "Hans Christian Oersted",
+          "Michael Faraday",
+          "Benjamin Franklin"
+        ],
+        "answer": "William Sturgeon",
+        "why": "Sturgeon, 1825: core + coil = stronger magnet."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Which American scientist discovered (in 1831) that moving a magnet through a loop of wire produces electricity?",
+        "options": [
+          "Joseph Henry",
+          "Michael Faraday",
+          "Hans Christian Oersted",
+          "Lewis Latimer"
+        ],
+        "answer": "Joseph Henry",
+        "why": "Joseph Henry (American) and Michael Faraday (British) made the same discovery separately: magnetism → electricity."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Who revolutionized the use of electricity by inventing the electric light bulb in 1879?",
+        "options": [
+          "Thomas Edison",
+          "Lewis Latimer",
+          "Benjamin Franklin",
+          "Alessandro Volta"
+        ],
+        "answer": "Thomas Edison",
+        "why": "Edison, 1879. (Lewis Latimer later made a filament that lasted longer and was cheaper.)"
+      },
+      {
+        "kind": "mc",
+        "prompt": "Whose kite experiment showed that lightning is a form of electricity?",
+        "options": [
+          "Benjamin Franklin",
+          "Thomas Edison",
+          "Luigi Galvani",
+          "Joseph Henry"
+        ],
+        "answer": "Benjamin Franklin",
+        "why": "Franklin flew a kite with a key during a thunderstorm."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Which one is an ELECTRONIC device?",
+        "options": [
+          "television",
+          "toaster",
+          "hair dryer",
+          "light bulb"
+        ],
+        "answer": "television",
+        "why": "Electronic devices communicate INFORMATION. A TV shows the news; a toaster only makes heat."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Which one is an ELECTRICAL device (not electronic)?",
+        "options": [
+          "toaster",
+          "cell phone",
+          "computer",
+          "digital watch"
+        ],
+        "answer": "toaster",
+        "why": "Electrical devices use electricity for POWER, like heat. They don’t transfer information."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What is the unit that measures how much current flows through part of a circuit in one second?",
+        "options": [
+          "ampere",
+          "volt",
+          "watt",
+          "kilowatt"
+        ],
+        "answer": "ampere",
+        "why": "Ampere = how much current. Volt = push. Watt = power."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What measures the amount of electrical push or force in a circuit?",
+        "options": [
+          "volt",
+          "ampere",
+          "watt",
+          "ohm"
+        ],
+        "answer": "volt",
+        "why": "Volt = push or force."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What measures power, or how fast work is done?",
+        "options": [
+          "watt",
+          "volt",
+          "ampere",
+          "meter"
+        ],
+        "answer": "watt",
+        "why": "Watt = power. 1 kilowatt = 1000 watts."
+      },
+      {
+        "kind": "mc",
+        "prompt": "A small appliance uses 240 watts at 120 volts. How many amperes does it need?",
+        "options": [
+          "2 amps",
+          "120 amps",
+          "360 amps",
+          "0.5 amps"
+        ],
+        "answer": "2 amps",
+        "why": "watts ÷ volts = amperes. 240 ÷ 120 = 2."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What kind of circuit has only ONE path for electricity?",
+        "options": [
+          "series circuit",
+          "parallel circuit",
+          "short circuit",
+          "integrated circuit"
+        ],
+        "answer": "series circuit",
+        "why": "Series = one path. If one bulb burns out, the whole strand goes out."
+      },
+      {
+        "kind": "mc",
+        "prompt": "On a strand of lights, one bulb burns out but all the others stay lit. What kind of circuit is it?",
+        "options": [
+          "parallel circuit",
+          "series circuit",
+          "short circuit",
+          "open circuit"
+        ],
+        "answer": "parallel circuit",
+        "why": "Parallel = each bulb has its own path."
+      },
+      {
+        "kind": "mc",
+        "prompt": "A light bulb’s filament slows the flow of electrons, heats up, and glows. The filament is a…",
+        "options": [
+          "resistor",
+          "conductor",
+          "insulator",
+          "switch"
+        ],
+        "answer": "resistor",
+        "why": "A resistor reduces the flow of electrons, which makes friction and heat."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What happens when electricity takes an unexpected path?",
+        "options": [
+          "a short circuit",
+          "a parallel circuit",
+          "static electricity",
+          "a magnetic field"
+        ],
+        "answer": "a short circuit",
+        "why": "Electricity always takes the easiest path. Short circuits can cause sparks and fires."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What opens the circuit when too much electricity flows through it?",
+        "options": [
+          "a fuse or circuit breaker",
+          "a resistor",
+          "an electrolyte",
+          "a semiconductor"
+        ],
+        "answer": "a fuse or circuit breaker",
+        "why": "A fuse’s thin wire breaks, or a circuit breaker pops a switch, so electricity stops flowing."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What machine converts motion into electrical energy?",
+        "options": [
+          "generator",
+          "electromagnet",
+          "battery",
+          "semiconductor"
+        ],
+        "answer": "generator",
+        "why": "A spinning magnet inside a coil of wire creates electric current."
+      },
+      {
+        "kind": "mc",
+        "prompt": "In the binary number system, what does a CLOSED circuit mean?",
+        "options": [
+          "1",
+          "0",
+          "yes and no",
+          "nothing"
+        ],
+        "answer": "1",
+        "why": "Open circuit = 0. Closed circuit = 1."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What major ingredient of sand is an excellent semiconductor?",
+        "options": [
+          "silicon",
+          "copper",
+          "iron",
+          "carbon"
+        ],
+        "answer": "silicon",
+        "why": "Microchips are made on chips of silicon."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What happens in a “dead” battery?",
+        "options": [
+          "The metals no longer react with the electrolyte",
+          "The battery runs out of magnets",
+          "The wires melt",
+          "The battery becomes a conductor"
+        ],
+        "answer": "The metals no longer react with the electrolyte",
+        "why": "One of the metals is used up or the electrolyte is depleted, so no electrons are free to move."
+      },
+      {
+        "kind": "mc",
+        "prompt": "What kind of battery is a car battery?",
+        "options": [
+          "wet-cell",
+          "dry-cell",
+          "solar",
+          "magnetic"
+        ],
+        "answer": "wet-cell",
+        "why": "Wet cells give a large current for a short time, like starting an engine. Most batteries we use are dry-cell."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Which part of the computer acts like its brain and processes information?",
+        "options": [
+          "CPU",
+          "RAM",
+          "ROM",
+          "hard drive"
+        ],
+        "answer": "CPU",
+        "why": "CPU = central processing unit."
+      },
+      {
+        "kind": "mc",
+        "prompt": "Which memory is built-in and cannot be deleted or changed by the CPU?",
+        "options": [
+          "ROM",
+          "RAM",
+          "CPU",
+          "flash drive"
+        ],
+        "answer": "ROM",
+        "why": "ROM = read only memory. RAM = temporary, lost when the computer is off."
+      },
+      {
+        "kind": "multi",
+        "prompt": "What two things are needed to make current electricity? Mark ALL correct answers.",
+        "options": [
+          "a circuit",
+          "a power source",
+          "a magnet",
+          "a resistor"
+        ],
+        "answers": [
+          "a circuit",
+          "a power source"
+        ],
+        "why": "A continuous, unbroken circuit AND a power source to start the electrons moving."
+      },
+      {
+        "kind": "multi",
+        "prompt": "Magnets attract objects made from which metals? Mark ALL correct answers.",
+        "options": [
+          "iron",
+          "nickel",
+          "cobalt",
+          "copper",
+          "aluminum"
+        ],
+        "answers": [
+          "iron",
+          "nickel",
+          "cobalt"
+        ],
+        "why": "Iron, nickel, and cobalt."
+      },
+      {
+        "kind": "multi",
+        "prompt": "Which are the three basic units of measurement for electricity? Mark ALL correct answers.",
+        "options": [
+          "volts",
+          "watts",
+          "amperes",
+          "meters",
+          "circuits"
+        ],
+        "answers": [
+          "volts",
+          "watts",
+          "amperes"
+        ],
+        "why": "Volts, watts, and amperes are related: watts ÷ volts = amperes."
+      },
+      {
+        "kind": "multi",
+        "prompt": "How can you make an electromagnet STRONGER? Mark ALL correct answers.",
+        "options": [
+          "add more coils of wire",
+          "use a larger core",
+          "add another battery",
+          "use fewer coils",
+          "take out the core"
+        ],
+        "answers": [
+          "add more coils of wire",
+          "use a larger core",
+          "add another battery"
+        ],
+        "why": "More coils, a larger core, and more power all make it stronger."
+      },
+      {
+        "kind": "multi",
+        "prompt": "Which are ELECTRONIC devices? Mark ALL correct answers.",
+        "options": [
+          "computer",
+          "cell phone",
+          "television",
+          "toaster",
+          "hair dryer"
+        ],
+        "answers": [
+          "computer",
+          "cell phone",
+          "television"
+        ],
+        "why": "Electronic devices communicate information. Toasters and hair dryers only use electricity for power."
+      },
+      {
+        "kind": "multi",
+        "prompt": "Which are data storage devices? Mark ALL correct answers.",
+        "options": [
+          "hard drive",
+          "CD-ROM",
+          "DVD",
+          "flash drive",
+          "RAM",
+          "keyboard"
+        ],
+        "answers": [
+          "hard drive",
+          "CD-ROM",
+          "DVD",
+          "flash drive"
+        ],
+        "why": "RAM and ROM can’t save information; a keyboard is an input device."
+      },
+      {
+        "kind": "multi",
+        "prompt": "Which are INPUT devices? Mark ALL correct answers.",
+        "options": [
+          "keyboard",
+          "mouse",
+          "scanner",
+          "modem",
+          "monitor",
+          "printer"
+        ],
+        "answers": [
+          "keyboard",
+          "mouse",
+          "scanner",
+          "modem"
+        ],
+        "why": "Monitors and printers are OUTPUT devices."
+      },
+      {
+        "kind": "multi",
+        "prompt": "What are benefits of integrated circuits? Mark ALL correct answers.",
+        "options": [
+          "small in size",
+          "inexpensive to produce",
+          "durable",
+          "need a lot of fluid"
+        ],
+        "answers": [
+          "small in size",
+          "inexpensive to produce",
+          "durable"
+        ],
+        "why": "Small, inexpensive, and durable."
+      }
+    ],
+    "extras": [
+      {
+        "prompt": "What is the difference between current electricity and static electricity?",
+        "answer": "Current electricity is the flow of electrons around a circuit. Static electricity is electrical charges building up on the surface of an object; it jumps from place to place and lasts only a moment."
+      },
+      {
+        "prompt": "What is the difference between a series circuit and a parallel circuit?",
+        "answer": "A series circuit has only one path, so if one bulb burns out they all go out. A parallel circuit has multiple paths, so if one bulb burns out the others stay lit."
+      },
+      {
+        "prompt": "How does a battery work?",
+        "answer": "A battery contains one or more electric cells. An electric cell uses chemical energy (two different metals and an electrolyte) to produce an electrical current. The freed electrons leave the negative terminal, travel along the wire path of the circuit, and enter the cell again through the positive terminal. It works as long as the chemical reaction continues."
+      },
+      {
+        "prompt": "Coils and core: how do they affect an electromagnet?",
+        "answer": "Coiling a current-carrying wire increases the strength of the magnetic field. Adding a metal core to the coil increases the magnetism even more. More coils make it stronger; a larger core lets it do even more work."
+      },
+      {
+        "prompt": "What is the relationship between electricity and magnetism?",
+        "answer": "They are related: a flow of electricity can produce a magnet, and a magnet can produce electricity."
+      },
+      {
+        "prompt": "Oersted vs. Henry and Faraday vs. Sturgeon: who discovered what?",
+        "answer": "Oersted (Danish, 1820): current in a wire produces a weak magnetic field. Henry (American) and Faraday (British), 1831: moving a magnet around or through a loop of wire produces electricity. Sturgeon (1825): adding a metal core to a coil of wire increases the magnetism even more."
+      },
+      {
+        "prompt": "How does a generator work?",
+        "answer": "A generator is a machine that converts motion into electrical energy. A turbine or engine turns a shaft, which spins a magnet inside a coil of wire. The spinning magnet creates an electric current in the coil."
+      },
+      {
+        "prompt": "What is the difference between electrical devices and electronic devices?",
+        "answer": "Both use current electricity and can do work. Electrical devices transfer electricity for POWER (a toaster makes heat). Electronic devices transfer INFORMATION (a TV shows the news)."
+      },
+      {
+        "prompt": "Name the parts of a computer and what they do.",
+        "answer": "CPU: the brain; processes information. ROM: built-in memory and programs that can’t be changed. RAM: stores information temporarily; lost when the computer is turned off. Data storage (hard drive, CD-ROM, DVD, flash drive) saves information. Input devices: keyboard, mouse, modem, scanner. Output devices: monitor, printer."
+      },
+      {
+        "prompt": "How are parallel and series circuits used in buildings?",
+        "answer": "Buildings are wired with parallel circuits, so each light and outlet has its own path and one burned-out bulb doesn’t shut off everything else. (Check this one against your notes; it isn’t spelled out on the pages we have.)"
+      },
+      {
+        "prompt": "Solve the Problem: your sister’s new 1500-watt blow dryer made the electricity in her room go out. What happened, and how could she prevent it?",
+        "answer": "Too much current flowed through the circuit (1500 W ÷ 120 V = 12.5 amps, plus the hot curlers), so the circuit breaker opened (or a fuse broke). To prevent it, don’t run the dryer and curlers on the same circuit at the same time, plug one into a different circuit, or use a lower-wattage dryer. (Our answer, built from pp. 190 and 195; the book doesn’t print one.)"
+      }
+    ],
+    "drills": [
+      "meaning",
+      "tfonly",
+      "multionly",
+      "mixed",
+      "extras",
+      "match",
+      "flash"
+    ],
+    "rival": "Static Shockers",
     "matchLength": 10
   }
 ];
